@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.blog-studio-state.json
+.hugo_build.lock
+resources/
+public/

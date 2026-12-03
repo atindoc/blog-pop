@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=BLOG POP
+Comment=博客内容工作台
+Exec=/home/arch/MyBlog/sh/blog-pop-app.sh
+Icon=/home/arch/MyBlog/static/img/blog-pop.png
+Terminal=false
+Categories=Utility;
+StartupNotify=true
+StartupWMClass=BlogPop
+Keywords=Blog;Hugo;Typora;博客;
