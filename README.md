@@ -4,6 +4,14 @@ Blog Pop 是一个运行在本机的 Hugo 博客工作台。它使用 Python 标
 
 > 这个仓库是安装到现有 Hugo 博客中的工具集，不是包含博客内容的完整站点，也不是托管在公网的 Web 服务。
 
+## 效果预览
+
+![Blog Pop 博客工作台：新建文章与封面库](docs/screenshots/blog-pop.png)
+
+Blog Pop 将原本分散在命令行和文件目录中的常用操作收进一个统一界面。你可以创建或更新文章、选择分类、管理和复用封面、预览并继续编辑最近文章，以及维护收藏和友链；完成内容后还可以直接触发博客发布流程。
+
+界面采用高饱和配色、粗黑描边和错位阴影，保持轻松鲜明的 Pop 视觉风格，同时让主要操作区域清晰直接。
+
 ## 功能
 
 - 新建普通文章以及 `book`、`movie`、`CS` 集合内容
@@ -107,18 +115,19 @@ BLOG_STUDIO_PORT=9000 BLOG_EDITOR=code ./sh/blog-pop-app.sh
 ## 项目结构
 
 ```text
-scripts/blog_studio.py       本地服务与工作台界面
-scripts/add_link.py          友链抓取与写入
-scripts/new_wizard.py        新建内容交互辅助
-scripts/pick_inline.py       终端选择器
-sh/blog-pop-app.sh           桌面启动入口
-sh/install-blog-pop-app.sh   GNOME/XDG 桌面入口安装器
-sh/new.sh                    新建文章与集合
-sh/star.sh                   新建收藏
-sh/link.sh                   添加友链
-sh/pub.sh                    构建、提交与推送
-desktop/blog-pop.desktop     桌面文件模板
-static/img/                  应用图标
+scripts/blog_studio.py         本地服务与工作台界面
+scripts/add_link.py            友链抓取与写入
+scripts/new_wizard.py          新建内容交互辅助
+scripts/pick_inline.py         终端选择器
+sh/blog-pop-app.sh             桌面启动入口
+sh/install-blog-pop-app.sh     GNOME/XDG 桌面入口安装器
+sh/new.sh                      新建文章与集合
+sh/star.sh                     新建收藏
+sh/link.sh                     添加友链
+sh/pub.sh                      构建、提交与推送
+desktop/blog-pop.desktop       桌面文件模板
+docs/screenshots/blog-pop.png  项目效果预览
+static/img/                    应用图标
 ```
 
 ## 卸载桌面入口
